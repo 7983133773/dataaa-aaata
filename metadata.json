@@ -1,0 +1,6 @@
+{
+  "name": "TeleWhats Relay",
+  "description": "Telegram bot controller for linked WhatsApp multi-device bulk messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
